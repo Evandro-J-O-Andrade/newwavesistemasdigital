@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- Declara que este é um documento HTML5 -->
+
+<html lang="pt-br">
+<!-- Define o idioma da página como português brasileiro -->
+
+<head>
+  <meta name="google-site-verification" content="V7lFV1_cimOzZiI_cU-CgiO9NIZcsCpElr_7h-J92qM" />
+  <meta charset="UTF-8" />
+  <!-- Define a codificação como UTF-8 para suportar acentos e caracteres especiais -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Garante que o layout se ajuste corretamente em dispositivos móveis -->
+
+  <meta name="description" content="New Wave Sistemas Digitais - Soluções tecnológicas modernas e personalizadas" />
+  <!-- Descrição para motores de busca -->
+
+  <meta name="keywords" content="New Wave, Sistemas Digitais, Tecnologia, Soluções, Software, Desenvolvimento" />
+  <!-- Palavras-chave para SEO -->
+
+  <meta name="author" content="New Wave Sistemas Digitais" />
+  <!-- Define o autor do site -->
+
+  <!-- Ícones e favicons da aplicação, todos localizados na pasta img -->
+  <link rel="icon" type="image/png" sizes="96x96" href="../img/favicon-96x96.png" />
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg" />
+  <link rel="shortcut icon" href="../img/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png" />
+  
+  <link rel="manifest" href="../site.webmanifest" />
+  <!-- Manifesto para suporte PWA -->
+
+  <title>New Wave Sistemas Digitais</title>
+  <!-- Título que aparece na aba do navegador -->
+
+  <!-- Importação do CSS global -->
+  <link rel="stylesheet" href="../css/index.css" />
+
+  <!-- Importação de estilos responsivos (caso esteja separado) -->
+  <link rel="stylesheet" href="/css/midiaquire.css" />
+
+  <!-- Importação da biblioteca Font Awesome para ícones de redes sociais -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- =================== NAVBAR =================== -->
+  <header class="navbar">
+    <!-- Cabeçalho fixo com a navegação principal -->
+
+    <div class="nav-container">
+      <!-- Container de navegação, com position relative para posicionar elementos absolutos como o menu -->
+
+      <div class="nav-logo">
+        <!-- Logo da empresa -->
+        <img src="../img/logoicon.png" alt="Ícone New Wave" class="logo-icon" />
+        <!-- Ícone do logo (parte gráfica) -->
+        <img src="../img/lentralog.png" alt="Nome New Wave" class="logo-nome" />
+        <!-- Logo com nome escrito -->
+      </div>
+
+      <!-- Ícone do menu hambúrguer visível apenas em mobile -->
+      <img src="../img/menu.png" alt="Menu Mobile" class="menu-hamburguer" id="btn-menu" />
+      <!--
+        - A imagem será escondida por padrão e exibida no mobile via CSS
+        - O id "btn-menu" é usado no JavaScript para controlar o clique
+      -->
+        <span id="span-menu">Menu</span> <!-- Texto opcional para acessibilidade para menu mobile -->
+
+      <nav id="menu-principal">
+        <!-- Navegação principal com links para páginas/seções -->
+        <a href="index.html" class="ativo" >Home</a>
+        <a href="/html/sobre.html" >Sobre</a>
+        <a href="/html/produtos.html" >Produtos</a>
+        <a href="/html/servicos.html" >Serviços</a>
+        <a  href="/html/vendas.html">Criação de Sites</a>
+        <a href="/html/contato.html" >Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =================== CONTEÚDO PRINCIPAL =================== -->
+  <main class="main-content">
+    <!-- Área principal da página -->
+
+    <section class="banner" id="home">
+      <!-- Seção do banner principal da home -->
+
+      <img src="/img/tsunami.png" alt="Banner Serviços" class="banner-img" />
+      <!-- Imagem de fundo para o banner -->
+
+      <div class="banner-conteudo">
+        <!-- Conteúdo sobreposto ao banner -->
+
+        <img src="../img/logoicon.png" alt="Logomarca New Wave" class="banner-logo" />
+        <!-- Logo central no banner -->
+
+        <h1>New Wave Sistemas Digitais</h1>
+        <!-- Título principal da empresa -->
+
+        <p class="slogan">Uma nova onda de tecnologia</p>
+        <!-- Frase de efeito / slogan -->
+      </div>
+    </section>
+
+    <section class="conteudo">
+      <!-- Texto institucional da empresa -->
+
+      <h2>Transformamos Tecnologia em Solução</h2>
+      <!-- Título da seção -->
+
+      <p>
+        A <strong>New Wave</strong> oferece sistemas digitais modernos e personalizados para empresas que desejam
+        profissionalizar seus processos com eficiência, segurança e performance.
+      </p>
+      <!-- Texto descritivo com destaque para o nome da empresa -->
+    </section>
+
+    <section class="conteudo destaques">
+      <!-- Destaques de produtos -->
+
+      <h2>Nossos Destaques</h2>
+      <!-- Título da seção -->
+
+      <div class="produtos-grid">
+        <!-- Grid com produtos em destaque -->
+
+        <div class="produto produto-home">
+          <img src="../img/produto1.jpeg" alt="Produto 1" />
+          <p>Controle de Orçamentos</p>
+        </div>
+
+        <div class="produto produto-home">
+          <img src="../img/produto2.jpeg" alt="Produto 2" />
+          <p>Gestão de Clientes</p>
+        </div>
+
+        <div class="produto produto-home">
+          <img src="../img/produto3.jpeg" alt="Produto 3" />
+          <p>Relatórios Interativos</p>
+        </div>
+
+        <div class="produto produto-home">
+          <img src="../img/produto4.png" alt="Produto 4" />
+          <p>Integração com Intranet</p>
+        </div>
+
+        <div class="produto produto-home">
+          <img src="../img/produto5.jpeg" alt="Produto 5" />
+          <p>Painel de Indicadores</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =================== RODAPÉ =================== -->
+  <footer class="rodape">
+    <!-- Rodapé com redes sociais e marca -->
+
+    <img src="../img/lentralog.png" alt="Logo Rodapé" />
+    <!-- Logo usado no rodapé -->
+
+    <p>&copy; 2017 New Wave Sistemas Digitais</p>
+    <!-- Direitos autorais -->
+
+    <div class="social-links">
+      <!-- Links sociais com ícones -->
+
+      <a href="https://wa.me/5511910669810" target="_blank" title="Converse pelo WhatsApp" class="social-link">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+
+      <a href="https://www.instagram.com/SEUINSTAGRAM" target="_blank" title="Siga no Instagram" class="social-link">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+
+      <a href="https://www.facebook.com/SEUFACEBOOK" target="_blank" title="Acompanhe no Facebook" class="social-link">
+        <i class="fab fa-facebook"></i> Facebook
+      </a>
+
+      <a href="https://www.linkedin.com/in/SEULINKEDIN" target="_blank" title="Veja no LinkedIn" class="social-link">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </footer>
+
+  <!-- =================== SCRIPT JS =================== -->
+  <script src="../js/index.js"defer></script>
+  <!-- Arquivo JavaScript externo que irá controlar o menu mobile -->
+</body>
+
+</html>

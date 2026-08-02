@@ -1,0 +1,8 @@
+# Arquivo robots.txt - Permite que os buscadores rastreiem o site
+User-agent: *
+Allow: /
+https://newwavesistemasdigital.netlify.app/
+https://newwavesistemasdigital.netlify.app/html/sobre.html
+https://newwavesistemasdigital.netlify.app/html/produtos.html
+https://newwavesistemasdigital.netlify.app/html/servicos.html
+https://newwavesistemasdigital.netlify.app/html/contato.html
